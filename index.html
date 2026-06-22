@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Makas Barbers | Sydenham Road, London</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: 'Montserrat', Arial, sans-serif;
+      background: #181818;
+      color: white;
+    }
+
+    header {
+      min-height: 90vh;
+      background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+        url("https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1600&q=80");
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px;
+    }
+
+    h1, h2 { font-family: 'Cinzel', serif; }
+
+    h1 {
+      font-size: 58px;
+      color: #d4af37;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #d4af37;
+      font-size: 34px;
+      text-align: center;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 15px 28px;
+      background: #d4af37;
+      color: #111;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #d4af37;
+      border: 2px solid #d4af37;
+    }
+
+    .scroll-down {
+      display: inline-block;
+      margin-top: 45px;
+      color: #d4af37;
+      font-size: 18px;
+      text-decoration: none;
+      animation: bounce 2s infinite;
+    }
+
+    .scroll-arrow {
+      font-size: 34px;
+      display: block;
+      line-height: 1;
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+      40% { transform: translateY(10px); }
+      60% { transform: translateY(5px); }
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 70px 20px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #242424;
+      padding: 25px;
+      border-radius: 10px;
+      border: 1px solid #3a3a3a;
+      text-align: center;
+    }
+
+    .info-box {
+      background: #242424;
+      padding: 30px;
+      border-radius: 10px;
+      border: 1px solid #3a3a3a;
+    }
+
+    iframe {
+      width: 100%;
+      height: 350px;
+      border: 0;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    .review-marquee {
+      overflow: hidden;
+      white-space: nowrap;
+      background: #222;
+      padding: 22px 0;
+      border-top: 2px solid #d4af37;
+      border-bottom: 2px solid #d4af37;
+      margin-top: 30px;
+    }
+
+    .review-track {
+      display: inline-block;
+      animation: scrollReviews 45s linear infinite;
+    }
+
+    .review-item {
+      display: inline-block;
+      margin-right: 80px;
+      font-size: 18px;
+    }
+
+    .review-stars {
+      color: #d4af37;
+      font-weight: bold;
+    }
+
+    @keyframes scrollReviews {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    footer {
+      background: #0a0a0a;
+      text-align: center;
+      padding: 25px;
+      color: #aaa;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 40px; }
+      h2 { font-size: 28px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <h1>Makas Barbers</h1>
+    <p>Sharp Cuts. Clean Fades. Relaxed Atmosphere.</p>
+
+    <a class="btn" href="tel:+44XXXXXXXXXX">📞 Call Now</a>
+
+    <a class="btn btn-outline" href="#contact">📍 Visit Us</a>
+
+    <br>
+
+    <a href="#about" class="scroll-down">
+      <span class="scroll-arrow">⌄</span>
+      Explore Makas
+    </a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p style="text-align:center;">
+    Makas Barbers is a local barber shop based on Sydenham Road in London.
+    We offer sharp fades, clean cuts, beard trims, grooming services and a friendly, relaxed environment.
+  </p>
+
+  <div class="cards">
+    <div class="card">✅ Friendly Staff</div>
+    <div class="card">✅ Skin Fades</div>
+    <div class="card">✅ Beard Trims</div>
+  </div>
+</section>
+
+<section>
+  <h2>Opening Hours</h2>
+  <div class="info-box">
+    <p><strong>Monday - Saturday:</strong> 09:00 - 19:00</p>
+    <p><strong>Sunday:</strong> 10:00 - 17:00</p>
+  </div>
+</section>
+
+<section>
+  <h2>Customer Reviews</h2>
+
+  <div class="review-marquee">
+    <div class="review-track">
+      <span class="review-item"><span class="review-stars">★★★★★</span> “Very friendly staff, excellent service and great prices.”</span>
+      <span class="review-item"><span class="review-stars">★★★★★</span> “Best Barber Shop in the area. Cleanest skin fade.”</span>
+      <span class="review-item"><span class="review-stars">★★★★★</span> “Professional, highly skilled, friendly and chilled environment!”</span>
+      <span class="review-item"><span class="review-stars">★★★★★</span> “Great service and a clean, relaxed atmosphere.”</span>
+      <span class="review-item"><span class="review-stars">★★★★★</span> “Sharp cuts and friendly barbers every time.”</span>
+
+      <span class="review-item"><span class="review-stars">★★★★★</span> “Very friendly staff, excellent service and great prices.”</span>
+      <span class="review-item"><span class="review-stars">★★★★★</span> “Best Barber Shop in the area. Cleanest skin fade.”</span>
+      <span class="review-item"><span class="review-stars">★★★★★</span> “Professional, highly skilled, friendly and chilled environment!”</span>
+      <span class="review-item"><span class="review-stars">★★★★★</span> “Great service and a clean, relaxed atmosphere.”</span>
+      <span class="review-item"><span class="review-stars">★★★★★</span> “Sharp cuts and friendly barbers every time.”</span>
+    </div>
+  </div>
+
+  <p style="text-align:center; margin-top:30px;">
+    <a class="btn"
+       href="https://www.google.com/search?q=Makas+Barbers+88+Sydenham+Road+London+SE26+5JX"
+       target="_blank">
+       ⭐ View Google Reviews
+    </a>
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Find Us</h2>
+  <div class="info-box">
+    <p><strong>Address:</strong> 88 Sydenham Road, London, SE26 5JX</p>
+    <p><strong>Phone:</strong> +44XXXXXXXXXX</p>
+
+    <a class="btn"
+       href="https://www.google.com/maps/search/?api=1&query=88+Sydenham+Road+London+SE26+5JX"
+       target="_blank">
+       Open in Google Maps
+    </a>
+
+    <iframe
+      src="https://www.google.com/maps?q=88%20Sydenham%20Road%20London%20SE26%205JX&output=embed"
+      loading="lazy">
+    </iframe>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Makas Barbers | Website by Half A Cut Customs</p>
+</footer>
+
+</body>
+</html>
